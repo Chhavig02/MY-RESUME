@@ -1,3 +1,3 @@
 ## Resume
 
-[View My Resume](./cu_resume.pdf)
+[View My Resume](./resume.pdf)
